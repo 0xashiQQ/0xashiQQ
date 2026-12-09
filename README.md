@@ -1,19 +1,55 @@
-# Hi, I'm Ashiq (`0xashiQQ`)
+# Hi, I'm ashiQ (`0xashiQQ`)
 
-Builder of web experiences, Telegram automation bots, and community tools.
+**Blockchain Developer · Smart Contract Engineer · Community Architect**
+
+I build decentralized protocols, custom 24/7 security & automation bots, and high-growth Web3 communities.
 
 ---
 
-## Featured Projects
+## Core Expertise
+
+- **Smart Contract & Token Deployment:** ERC-20, SPL, tokenomics, multi-chain deployment & audited safety
+- **Blockchain Architecture & Consensus:** High-throughput consensus models, cryptographic validation, distributed systems
+- **Protocol Testing & Vulnerability Audit:** Testnet validator ops, stress testing, high-impact bug bounties
+- **Custom Bot Systems & Server Defense:** 24/7 Discord/Telegram bots, anti-raid shields, drainer-link protection, role gating
+- **Cross-Platform Community Scaling:** 0 to 150k+ community growth, cross-project management
+- **Social Media Narrative & Strategy:** Web3 brand positioning, organic acquisition, engagement campaigns
+
+---
+
+## What I Do
+
+| Track | Focus |
+| :--- | :--- |
+| **01 // CONTRACTS** | Smart contract & token deployment (ERC-20, SPL, multi-chain, audited safety) |
+| **02 // PROTOCOL** | Blockchain & consensus testing, testnet validator ops, bug bounties |
+| **03 // DEFENSE** | 24/7 custom bots, anti-raid shields, zero-trust server security |
+| **04 // SOCIAL** | Cross-project Web3 growth, viral narratives, 0 to 150k+ scaling |
+
+---
+
+## Experience
+
+- **Darkhorse** — *Community Admin* · Bitcoin-native launchpad built on RGB v0.11
+- **Acepyr** — *Community Admin* · Prediction market for open-ended questions & debates on Base
+- **DAWN Internet** — *Community Moderator* · Decentralized broadband network on Solana
+- **Utexo** — *Community Moderator* · Bitcoin-native execution & settlement layer for stablecoin payments (RGB)
+- **Retium Chain** — *Community Moderator* · Layer 1 blockchain with parallel blocks & post-quantum signatures
+
+---
+
+## Featured Repositories
 
 | Project | Description | Tech | Link |
 | :--- | :--- | :--- | :--- |
-| **Elite Engage Bot** | Private X (Twitter) engagement network Telegram bot with a point economy, batch verification, and automated task scheduling. | Python, `python-telegram-bot`, SQLite | [0xashiQQ/elite-engage-bot](https://github.com/0xashiQQ/elite-engage-bot) |
-| **Ashiq Portfolio** | Personal portfolio website template — open source so anyone can fork and customize it for their own site. | HTML, CSS, JavaScript | [0xashiQQ/ashiq-portfolio](https://github.com/0xashiQQ/ashiq-portfolio) |
+| **Elite Engage Bot** | Private X (Twitter) engagement network Telegram bot with point economy, batch verification, and automated task scheduling. | Python, `python-telegram-bot`, SQLite | [0xashiQQ/elite-engage-bot](https://github.com/0xashiQQ/elite-engage-bot) |
+| **Ashiq Portfolio** | Personal developer & Web3 community architect portfolio website — open source for anyone to fork and customize. | HTML, CSS, JavaScript | [0xashiQQ/ashiq-portfolio](https://github.com/0xashiQQ/ashiq-portfolio) |
 
 ---
 
-## What I Work On
-- **Telegram & Discord Bots:** Automated workflows, point/task systems, and moderation tools.
-- **Web & Portfolio Design:** Clean, responsive personal sites.
-- **Automation:** Python scripts, scheduled jobs, and API integrations.
+## Connect
+
+- **X / Twitter:** [@0xashiQ_](https://x.com/0xashiQ_)
+- **Discord:** `0xashiQ_77x`
+- **Telegram:** [@ashIQ_BNF](https://t.me/ashIQ_BNF)
+- **Email:** `tobiweb377x@gmail.com`
