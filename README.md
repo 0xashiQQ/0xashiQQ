@@ -45,6 +45,7 @@ I build decentralized protocols, custom 24/7 security & automation bots, and hig
 | **Elite Engage Bot** | Private X (Twitter) engagement network Telegram bot with point economy, batch verification, and automated task scheduling. | Python, `python-telegram-bot`, SQLite | [0xashiQQ/elite-engage-bot](https://github.com/0xashiQQ/elite-engage-bot) |
 | **Ashiq Portfolio** | Personal developer & Web3 community architect portfolio website — open source for anyone to fork and customize. | HTML, CSS, JavaScript | [0xashiQQ/ashiq-portfolio](https://github.com/0xashiQQ/ashiq-portfolio) |
 | **OpenCode DSH Bridge** | Zero-terminal local OpenAI-compatible HTTP bridge and auto-start plugin exposing OpenCode CLI models to DeepSeek Harness (dsh). | Node.js, JavaScript, MIT | [0xashiQQ/opencode-dsh-bridge](https://github.com/0xashiQQ/opencode-dsh-bridge) |
+| **Video Creation Skill** | Reusable agent skill for producing polished product, launch & demo videos with a steady camera, smooth pacing, and verified on-chain proof flows. | Agent Skill, HyperFrames, MIT | [0xashiQQ/video-creation-skill](https://github.com/0xashiQQ/video-creation-skill) |
 
 ---
 
